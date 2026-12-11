@@ -126,7 +126,6 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 /* 소개 */
 .about .grid{ display:grid; gap:36px; }
 .about .txt p:not([class]){ margin-top:14px; }
-.about .lead{ margin-top:18px; }
 .checks{ margin-top:26px; display:grid; gap:10px; }
 .checks li{ position:relative; padding:14px 16px 14px 44px; background:var(--white); border:1px solid var(--line); border-radius:var(--r); font-weight:600; color:var(--ink); }
 .checks li::before{ content:""; position:absolute; left:18px; top:50%; width:10px; height:6px; margin-top:-5px; border-left:1.6px solid var(--berry); border-bottom:1.6px solid var(--berry); transform:rotate(-45deg); }
@@ -233,7 +232,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 }
 @media (max-width:899.98px) and (max-height:600px){ .hero .sub, .hero .kname, .hero .meta{ display:none; } .hero h1{ font-size:2.4rem; } .hero .quote{ font-size:1.05rem; } }
 @media (max-width:899.98px) and (max-height:500px){ .hero .wrap{ padding-top:18px; } .hero .kicker{ display:none; } .hero h1{ margin-top:0; font-size:2.3rem; } .hero h1 span{ display:inline; } .hero .quote{ margin-top:8px; font-size:1.05rem; } .hero .meta{ display:none; } .hero .btns{ margin-top:12px; } }
-@media (max-width:429.98px){ .logo small{ display:none; } .nav .btn{ padding:.35em .8em; font-size:.84rem; } }
+@media (max-width:429.98px){ .logo{ flex-direction:column; align-items:flex-start; gap:3px; } .logo b{ font-size:1.2rem; } .logo small{ font-size:.72rem; letter-spacing:.04em; } .nav .btn{ padding:.35em .8em; font-size:.84rem; } }
 @media (max-width:399.98px){
   .info .row{ grid-template-columns:minmax(0,1fr); gap:2px; }
   .card dl div{ grid-template-columns:minmax(0,1fr); gap:2px; }
@@ -288,7 +287,6 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
       <div class="txt reveal">
         <p class="no">01 · ABOUT</p>
         <h2 class="h2" id="ab-h"><span class="en">Private atelier</span>1:1 프라이빗 뷰티샵</h2>
-        <p class="lead">예쁜너뷰티는 대구 동구 신천동, 동대구역 인근에 위치한 1:1 프라이빗 뷰티샵입니다.</p>
         <p>100% 예약제로 운영되는 1:1 프라이빗 뷰티샵으로 다른 고객과 동시에 진행하지 않아 상담부터 관리까지 나만을 위한 시간으로 편안하게 이용하실 수 있습니다.</p>
         <ul class="checks"><li>1:1 맞춤 페이스 디자인</li><li>섬세한 수기 테크닉과 복합 기기관리</li><li>프라이빗한 1인 예약제 에스테틱</li><li>동대구역 인근 위치 및 주차 지원</li></ul>
       </div>
@@ -354,8 +352,8 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
       </div>
       <div class="prices reveal">
         <div class="mbox">
-          <div class="mgroup"><h3>얼굴관리 ㅣ 윤곽 · 리프팅</h3><ul class="mlist"><li><span>V라인리프팅<small>윤곽관리 · 약 60~75분</small></span><b>89,000원</b></li><li><span>작은얼굴 탄력리프팅<small>붓기순환 · 탄력</small></span><b>69,000원</b></li></ul></div>
-          <div class="mgroup"><h3>피부관리 ㅣ 수분 · 모공 · 진정 · 탄력</h3><ul class="mlist"><li><span>물방울 수분탄력<small>기본수분</small></span><b>69,000원</b></li><li><span>물방울 패키지 6종<small>고민별</small></span><b>69,000~139,000원</b></li></ul></div>
+          <div class="mgroup"><h3>얼굴관리 · 윤곽 · 리프팅</h3><ul class="mlist"><li><span>V라인리프팅<small>윤곽관리 · 약 60~75분</small></span><b>89,000원</b></li><li><span>작은얼굴 탄력리프팅<small>붓기순환 · 탄력</small></span><b>69,000원</b></li></ul></div>
+          <div class="mgroup"><h3>피부관리 · 수분 · 모공 · 진정 · 탄력</h3><ul class="mlist"><li><span>물방울 수분탄력<small>기본수분</small></span><b>69,000원</b></li><li><span>물방울 패키지 6종<small>고민별</small></span><b>69,000~139,000원</b></li></ul></div>
         </div>
         <div class="mbox">
           <div class="mgroup"><h3>횟수권 · 회원권</h3><ul class="mlist"><li><span>횟수권<small>브이 · 탄력 3회 / 5회권</small></span><b class="ask">상담 안내</b></li><li><span>회원권<small>윤곽 · 피부 · 속눈썹 통합</small></span><b class="ask">상담 안내</b></li></ul></div>
@@ -372,9 +370,9 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
         <p class="no">04 · VISIT</p>
         <h2 class="h2" id="vi-h"><span class="en">Visit</span>오시는 길</h2>
         <dl class="info">
-          <div class="row"><dt>주소</dt><dd>대구 동구 송라로10길 33 <span class="nw">301동 1225호</span><small>대구 신천동 동대구센트럴시티자이 상가 내 · 솔렌스힐 맞은편 상가동</small></dd></div>
-          <div class="row"><dt>찾기</dt><dd><span class="ways"><span>미미헤어와 오레시피 사이</span><span>삼성영어셀레나 간판 아래 출입구로 입장 후 오른쪽 코너</span><span>신천역 도보 약 7~10분 · 동대구역 차량 약 5분 거리</span></span></dd></div>
-          <div class="row"><dt>주차</dt><dd>네비게이션에 <span class="nw">[ 동대구센트럴시티자이 상가주차장 ]</span> 검색<small>상가 주차장 이용 가능 · 주차 후 건물 내에서 바로 매장으로 이동 가능 (엘리베이터 2층) · 주차 등록 지원</small></dd></div>
+          <div class="row"><dt>주소</dt><dd>대구 동구 송라로10길 33 <span class="nw">301동 1225호</span><small>대구 신천동 동대구센트럴시티자이 상가 내 · <span class="nw">솔렌스힐 맞은편 상가동</span></small></dd></div>
+          <div class="row"><dt>찾기</dt><dd><span class="ways"><span>미미헤어와 오레시피 사이</span><span>삼성영어셀레나 간판 아래 출입구로 입장 후 <span class="nw">오른쪽 코너</span></span><span><span class="nw">신천역 도보 약 7~10분</span> · <span class="nw">동대구역 차량 약 5분 거리</span></span></span></dd></div>
+          <div class="row"><dt>주차</dt><dd>네비게이션에 <span class="nw">[ 동대구센트럴시티자이 상가주차장 ] 검색</span><small>상가 주차장 이용 가능 · 주차 후 건물 내에서 바로 매장으로 이동 가능 (엘리베이터 2층) · <span class="nw">주차 등록 지원</span></small></dd></div>
           <div class="row"><dt>시간</dt><dd>월 - 금 <span class="nw">10:00 - 20:00</span><br />토 <span class="nw">09:00 - 17:00</span><small>일요일 정기휴무 · 100% 예약제</small></dd></div>
           <div class="row"><dt>문의</dt><dd><a href="tel:01074696263">010-7469-6263</a> · <a href="sms:01074696263">문자</a> · <a href="https://pf.kakao.com/_sKMqX" target="_blank" rel="noopener">카카오톡채널</a></dd></div>
         </dl>
